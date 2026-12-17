@@ -2,7 +2,7 @@
    Todo es editable desde la app; estos son solo los valores de arranque. */
 window.MT = window.MT || {};
 
-MT.VERSION = "1.0.0";
+MT.VERSION = "1.0.1";
 
 MT.TASK_PHASES = ["Semana 1", "Semana 1-2", "Semana 2", "Semana 3-4", "Semana 5-8", "Semana 9-12"];
 

@@ -675,7 +675,7 @@
     <section class="card">
       <div class="card-head">
         <div><h2 class="card-title">Simulador</h2><p class="card-sub">Toca y desliza. El dashboard se actualiza al instante.</p></div>
-        <span class="pill">${state.assumptions.services} servicios/mes</span>
+        <span class="pill" data-sim-pill>${state.assumptions.services} servicios/mes</span>
       </div>
       <div class="sim-grid">
         ${slider("assumptions.services", "Servicios al mes", a.services, 10, 100, 1, sliderText("assumptions.services", a.services))}
@@ -805,6 +805,8 @@
     const dash = $("#numbersDashboard");
     if (dash) dash.innerHTML = renderNumbersDashboard(m);
     updateSliderLabels();
+    const simPill = $("[data-sim-pill]");
+    if (simPill) simPill.textContent = `${Math.round(n(state.assumptions.services))} servicios/mes`;
   }
 
   // ---------- aprender ----------

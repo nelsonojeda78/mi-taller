@@ -1,6 +1,6 @@
 /* Service Worker — Mi Taller
    Cache-first para el shell. Funciona sin internet después de la primera visita. */
-const VERSION = "v1.0.0";
+const VERSION = "v1.0.1";
 const CACHE = "mi-taller-" + VERSION;
 
 const SHELL = [
